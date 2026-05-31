@@ -1,0 +1,12 @@
+/.vscode
+/backend/.venv
+/backend/.env
+/backend/.env.mysql.local
+/backend/requirements.generated.txt
+/backend/logs
+/backend/.idea
+/backend/resource/exports
+
+/frontend/.next
+/frontend/node_modules
+/frontend/tsconfig.tsbuildinfo
